@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Spesial Food Receipt</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+  </head>
+  <body class="bg-slate-50 text-slate-800 min-h-screen">
+    <header class="bg-orange-500 text-white py-8 shadow">
+      <div class="max-w-6xl mx-auto px-4">
+        <h1 class="text-3xl md:text-4xl font-bold">🍳 Cari Resep</h1>
+        <p class="mt-1 text-orange-100">
+          Data diambil dari API DummyJSON menggunakan Fetch API
+        </p>
+
+        <form id="form-cari" class="mt-5 flex gap-2 max-w-xl">
+          <input
+            id="input-cari"
+            type="text"
+            placeholder="Cari resep, contoh: pizza, chicken, pasta..."
+            class="flex-1 rounded-lg px-4 py-2 text-slate-800 focus:outline-none focus:ring-2 focus:ring-orange-200"
+          />
+          <button
+            type="submit"
+            class="bg-white text-orange-600 font-semibold px-5 py-2 rounded-lg hover:bg-orange-100 transition"
+          >
+            Cari
+          </button>
+        </form>
+      </div>
+    </header>
+
+    <main class="max-w-6xl mx-auto px-4 py-8">
+      <p id="status" class="text-center text-slate-500 mb-6"></p>
+
+      <section
+        id="hasil"
+        class="grid gap-6 sm:grid-cols-2 lg:grid-cols-3"
+      ></section>
+    </main>
+
+    <footer class="text-center text-sm text-slate-400 py-6"></footer>
+
+    <script src="web_api.js"></script>
+  </body>
+</html>
